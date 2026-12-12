@@ -1,6 +1,6 @@
 # Pipeline Híbrido de Alfabetização no Brasil
 
-Projeto da Fase 2 do MBA em AI Scientist (FIAP / POSTECH). A proposta é construir uma pipeline de dados híbrida, batch e streaming, que integra as fontes públicas do Indicador Criança Alfabetizada e entrega uma camada analítica confiável para apoiar políticas públicas de educação. A solução roda na AWS, em arquitetura medalhão, e foi desenhada para ser provisionada e destruída em qualquer conta com um comando.
+Projeto da Fase 2 da Pós-graduação em AI Scientist (FIAP / POSTECH). A proposta é construir uma pipeline de dados híbrida, batch e streaming, que integra as fontes públicas do Indicador Criança Alfabetizada e entrega uma camada analítica confiável para apoiar políticas públicas de educação. A solução roda na AWS, em arquitetura medalhão, e foi desenhada para ser provisionada e destruída em qualquer conta com um comando.
 
 ## Contexto do problema
 
